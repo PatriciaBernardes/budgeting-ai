@@ -1,0 +1,53 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '4.0.10'
+    id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'dio'
+version = '0.0.1-SNAPSHOT'
+description = 'API de orcamento inteligente com Spring AI'
+
+java {
+    // Spring Boot 4.0 e Spring AI 2.0 exigem no minimo Java 21.
+    // Usamos 25, igual ao repositorio do curso.
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter'
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    // O BOM define as versoes de todos os modulos do Spring AI.
+    // Sem ele, o starter abaixo fica sem versao e o Gradle nao resolve.
+    implementation platform("org.springframework.ai:spring-ai-bom:2.0.3")
+
+    // Este starter traz o ChatClient, a autoconfiguracao e o modelo Gemini.
+    // Declarar spring-ai-google-genai sozinho NAO traz o ChatClient.
+    implementation 'org.springframework.ai:spring-ai-starter-model-google-genai'
+
+    runtimeOnly 'com.h2database:h2'
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testImplementation 'org.springframework.boot:spring-boot-starter-data-jpa-test'
+    testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+    // Mostra no console cada teste que passa, falha ou e ignorado.
+    // Sem isso, o Gradle so diz "BUILD SUCCESSFUL" e voce nao sabe
+    // quantos testes realmente rodaram.
+    testLogging {
+        events "passed", "failed", "skipped"
+    }
+}
