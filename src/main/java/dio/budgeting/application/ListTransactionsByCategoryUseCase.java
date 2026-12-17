@@ -13,7 +13,7 @@ import dio.budgeting.domain.TransactionRepository;
  *
  * Categoria nula significa "todas". Foi decidido assim, em vez de dois
  * metodos, porque o modelo de IA escolhe entre opcoes e nao lida bem com a
- * obrigacao de saber se o filtro existe. Na Etapa 7 o tool calling expoe
+ * obrigacao de saber se o filtro existe. O tool calling expoe
  * exatamente este metodo.
  */
 @Service

@@ -58,10 +58,10 @@ public final class Transaction {
      * Usado pelos casos de uso quando o usuario informa um gasto ou receita.
      */
     public static Transaction register(String description,
-                                       BigDecimal amount,
-                                       TransactionType type,
-                                       Category category,
-                                       LocalDate occurredAt) {
+                                    BigDecimal amount,
+                                    TransactionType type,
+                                    Category category,
+                                    LocalDate occurredAt) {
         return create(TransactionId.newId(), description, amount, type, category, occurredAt);
     }
 
@@ -71,11 +71,11 @@ public final class Transaction {
      * de novo de proposito: dado corrompido no banco deve falhar alto.
      */
     public static Transaction restore(TransactionId id,
-                                      String description,
-                                      BigDecimal amount,
-                                      TransactionType type,
-                                      Category category,
-                                      LocalDate occurredAt) {
+                                    String description,
+                                    BigDecimal amount,
+                                    TransactionType type,
+                                    Category category,
+                                    LocalDate occurredAt) {
         Objects.requireNonNull(id, "Identificador e obrigatorio");
         return create(id, description, amount, type, category, occurredAt);
     }
@@ -83,11 +83,11 @@ public final class Transaction {
     // Toda a validacao em um lugar so. Se a regra mudar, muda aqui e nenhum
     // outro ponto do projeto precisa saber.
     private static Transaction create(TransactionId id,
-                                      String description,
-                                      BigDecimal amount,
-                                      TransactionType type,
-                                      Category category,
-                                      LocalDate occurredAt) {
+                                    String description,
+                                    BigDecimal amount,
+                                    TransactionType type,
+                                    Category category,
+                                    LocalDate occurredAt) {
 
         Objects.requireNonNull(type, "Tipo da transacao e obrigatorio");
 

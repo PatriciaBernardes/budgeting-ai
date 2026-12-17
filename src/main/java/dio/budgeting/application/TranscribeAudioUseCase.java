@@ -31,7 +31,7 @@ public class TranscribeAudioUseCase {
     private final FinancialAssistant assistant;
 
     public TranscribeAudioUseCase(AudioTranscriber transcriber,
-                                  FinancialAssistant assistant) {
+                                FinancialAssistant assistant) {
         this.transcriber = transcriber;
         this.assistant = assistant;
     }

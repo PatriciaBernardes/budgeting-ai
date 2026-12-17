@@ -11,7 +11,7 @@ import dio.budgeting.domain.TransactionType;
  * Saida de qualquer caso de uso que devolva UMA transacao.
  *
  * Existe para que application nao exponha a entidade de dominio para fora.
- * Na Etapa 5 este record vira o corpo do JSON, e na Etapa 7 o texto que o
+ * Record vira o corpo do JSON, o texto que o
  * modelo de IA le. Um unico formato para os dois.
  */
 public record TransactionOutput(

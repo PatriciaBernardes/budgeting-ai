@@ -8,7 +8,7 @@ import java.util.Optional;
  * Contrato de persistencia de transacoes.
  *
  * Esta interface mora no dominio e nao conhece JPA, SQL nem Spring Data.
- * A implementacao (Etapa 3) fica em infrastructure/persistence e e quem
+ * A implementacao fica em infrastructure/persistence e e quem
  * sabe que existe uma tabela. Consequencia pratica: os casos de uso rodam
  * em teste com um mapa em memoria, sem banco e sem contexto Spring.
  *

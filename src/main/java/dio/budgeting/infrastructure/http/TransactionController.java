@@ -56,7 +56,7 @@ public class TransactionController {
      * Categoria como parametro opcional. Ausente significa "todas".
      * O valor chega pelo nome do enum (ALIMENTACAO) ou pelo rotulo
      * (alimentacao), porque TransactionType.fromLabel e Category.fromLabel
-     * aceitam os dois formatos. Isso importa na Etapa 7, quando a IA monta a
+     * aceitam os dois formatos. Isso importa, quando a IA monta a
      * URL a partir de texto livre do usuario.
      */
     @GetMapping

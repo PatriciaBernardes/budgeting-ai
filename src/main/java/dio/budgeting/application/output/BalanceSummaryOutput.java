@@ -10,7 +10,7 @@ import dio.budgeting.domain.Category;
  *
  * Campos separados de proposito: totalIncome e totalExpense existem para o
  * usuario entender de onde veio o saldo, e nao apenas ver um numero final.
- * expensesByCategory alimenta o grafico do dashboard na Etapa 11.
+ * expensesByCategory alimenta o grafico do dashboard.
  */
 public record BalanceSummaryOutput(
         BigDecimal initialBalance,

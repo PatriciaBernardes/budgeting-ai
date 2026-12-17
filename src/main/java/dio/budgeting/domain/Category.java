@@ -5,7 +5,7 @@ package dio.budgeting.domain;
  *
  * Enum, e nao tabela no banco, por tres motivos: o conjunto e pequeno e
  * muda raramente, o modelo de IA escolhe melhor entre opcoes fechadas do que
- * inventando texto livre, e o dashboard da Etapa 11 ganha agrupamento estavel.
+ * inventando texto livre, e o dashboard ganha agrupamento estavel.
  * Se um dia a lista precisar ser editavel pelo usuario, ela vira entidade,
  * e o resto do codigo, que depende do tipo Category, continua compilando.
  */
