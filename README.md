@@ -476,6 +476,14 @@ budgeting-ai/
 └── README.md
 ```
 
+
+## Frontend
+
+Painel visual em repositório separado:
+[budgeting-web](https://github.com/PatriciaBernardes/budgeting-web).
+Consome apenas os endpoints documentados abaixo e exige CORS liberado no backend.
+
+
 ## Licença
 
 Projeto de estudo, sem licença definida.
