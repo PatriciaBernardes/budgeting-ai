@@ -2,7 +2,7 @@
 
 API de orçamento pessoal com assistente financeiro que **ouve, entende e 
 responde**. O usuário fala um gasto, a IA transcreve, interpreta,
-grava a transação e devolve a resposta — em texto ou em áudio.
+grava a transação e devolve a resposta — em texto.
 
 > 🎙️ "Gastei R$ 50 no almoço hoje"
 > → despesa de `50,00` em `ALIMENTACAO`, data correta, resposta falada.
