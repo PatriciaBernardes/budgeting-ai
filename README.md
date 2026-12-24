@@ -1,7 +1,7 @@
 # Budgeting AI
 
 API de orçamento pessoal com assistente financeiro que **ouve, entende e 
-responde em voz**. O usuário fala um gasto, a IA transcreve, interpreta,
+responde**. O usuário fala um gasto, a IA transcreve, interpreta,
 grava a transação e devolve a resposta — em texto ou em áudio.
 
 > 🎙️ "Gastei R$ 50 no almoço hoje"
